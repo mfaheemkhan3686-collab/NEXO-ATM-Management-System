@@ -21,6 +21,6 @@ ATM v1.2 (Jira ATM-155). The approved candidate package is recorded in ATM-151; 
 Full application regression and targeted v1.2 UI/database checks remain Not Run/deferred. .NET 6 support, dependency vulnerability, SQLite compatibility and documented environment risks remain unresolved. This is not production-ready or security-cleared software. Source contains demonstration authentication, sample data and machine-specific image paths; restrict to authorized private academic use and verify third-party image rights before distribution. Use synthetic data only.
 
 ### Repository and release status
-Source import and release asset publication are pending. This preparation commit does not establish a complete source import, new build, runtime acceptance or published release.
+Source import verified: all 47 candidate source/resource files match the approved ATM-151 archive at commit `da94c0579a63b1de720072e95b6d6dd8653452d8`. Release asset publication remains pending. No new build or runtime execution is claimed.
 
 Jira: [ATM-155](https://muhammadmuzammil5125.atlassian.net/browse/ATM-155).
